@@ -143,9 +143,9 @@ Two kinds of reference are deliberately left as plain text rather than
 guessed at: `Peter 1:6-7` on 2026-07-07, which is missing its book number,
 and `Psalms 119: (18)`, whose shape is too irregular to parse.
 
-`/scripture/` lists all 384 references in canonical order, Genesis to
+`/scripture/` lists all 393 references in canonical order, Genesis to
 Revelation, each linking to the devo that quotes it -- or to each of them,
-for the 44 verses cited more than once. It is linked from the home page
+for the 46 verses cited more than once. It is linked from the home page
 only. The page is built by `src/_data/scriptureIndex.js`, which reads the
 Markdown directly rather than going through collections so it does not
 depend on every devo having rendered first.
@@ -1012,10 +1012,10 @@ with the rest of the hand-entered devos, headers and bodies verbatim, so
 
 ---
 
-#### November 2026 — 17 devos — `references/manual-devos.md`
+#### November 2026 — 21 devos — `references/manual-devos.md`
 
-The last three of the hospital-bed series plus fourteen devos outside it, and
-the first month with no screenshot folder of its own. All seventeen were
+The last three of the hospital-bed series plus eighteen devos outside it, and
+the first month with no screenshot folder of its own. All twenty-one were
 hand-entered,
 so there is nothing to capture and no `references/nov-2026/` to create -- they
 are entries in `references/manual-devos.md` like every other pasted devo. A
@@ -1029,16 +1029,19 @@ alongside.
   Nov 6th 5:58 AM", "Mon, Nov 9th 7:04 AM", "Tue, Nov 10th 5:42 AM", "Wed,
   Nov 11th 5:52 AM", "Thurs, Nov 12th 6:32 AM", "Fri, Nov 13th 5:55 AM",
   "Mon, Nov 16th 6:56 AM", "Tue, Nov 17th 7:19 AM", "Wed, Nov 18th 6:26 AM",
-  "Fri, Nov 20th 9:24 AM", "Sun, Nov 22th 8:40 PM", "Tue, Nov 24th 7:36 AM"
-  and "Wed, Nov 25th 8:21 AM". Nov 2 2026 *is* a Monday and so on through Nov
-  25 -- header and calendar agree on all seventeen, unlike 2026-10-30 in the
-  batch before them. All seventeen headers drop the "at" the other entries
-  use; Nov 5's opens with a stray comma, and it and Nov 12 abbreviate the
-  weekday "Thurs". Nothing reads the field, so none of it needed fixing.
+  "Fri, Nov 20th 9:24 AM", "Sun, Nov 22th 8:40 PM", "Tue, Nov 24th 7:36 AM",
+  "Wed, Nov 25th 8:21 AM", "Thur, Nov 26th 6:15 AM", "Fri, Nov 27th 6:04 AM",
+  "Sat, Nov 28th 6:44 AM" and "Mon, Nov 30th 5:23 AM". Nov 2 2026 *is* a
+  Monday and so on through Nov 30 -- header and calendar agree on all
+  twenty-one, unlike 2026-10-30 in the batch before them. All twenty-one
+  headers drop the "at" the other entries use; Nov 5's opens with a stray
+  comma. The weekday gets abbreviated three different ways across the month
+  -- "Thurs" on Nov 5 and Nov 12, "Thur" on Nov 26 -- and the ordinal is
+  wrong once, "22th". Nothing reads the field, so none of it needed fixing.
 - **Nov 22's header writes "22th" for 22nd.** The weekday still checks out --
   Nov 22 2026 is a Sunday -- so the date is not in doubt and the ordinal is
   left as he typed it.
-- **The Nov 10 to Nov 25 entries omit `source:`**, which the file documents
+- **The Nov 10 to Nov 30 entries omit `source:`**, which the file documents
   as defaulting to `manual`. Taken as manual, consistent with every other
   entry here and with there being no November screenshots at all.
 - **Nothing was assumed about the Nov 19 gap**, because he explains it
@@ -1047,7 +1050,14 @@ alongside.
 
 *Coverage*
 
-- Nov 2 -- Nov 25, all seventeen text-only, no screenshots.
+- **November is complete at 21 devos**, Nov 2 to Nov 30, all text-only and
+  no screenshots. The month has 21 weekdays and 19 of them carry a devo;
+  the other two are weekend days.
+- **No devo on Nov 19 (Thu) or Nov 23 (Mon).** The Nov 19 gap is the one he
+  explains himself, below. Nothing accounts for Nov 23.
+- **Two weekend devos**, Sunday Nov 22 and Saturday Nov 28. Before this month
+  the archive had exactly one weekend day with anything on it, Saturday
+  2026-03-28, which carries two.
 - **Nov 22 is the archive's first Sunday devo**, and at 8:40 PM the latest
   hour of any devo in it -- the previous latest was 4:54 PM on 2026-04-03.
   Only one other weekend day carries a devo at all, Saturday 2026-03-28,
@@ -1064,9 +1074,9 @@ alongside.
   our internet was down." Every other gap in this archive is inferred from an
   absence; this is the only one he accounts for himself, so it needs no
   assumption at all.
-- **Nov 26 onward has not been provided yet**, so the archive currently ends
-  at Nov 25. Nov 26 is Thanksgiving, which 2026-11-24's excerpt looks ahead
-  to.
+- **December has not been provided yet**, so the archive currently ends at
+  Nov 30. Nov 26 is Thanksgiving, which 2026-11-24's excerpt looks ahead to
+  and 2026-11-26 then marks on the day.
 - **2 Chronicles enters the archive** on 2026-11-16, its first citation in
   216 devos, which adds the 43rd filled square to the book grid.
 
@@ -1115,6 +1125,17 @@ alongside.
   quotation across two lines, breaking after "my deliverer;" the way a psalm
   is set. Every other scripture quotation in the archive is one paragraph in
   the bubble, so this follows them.
+- **`2Timothy 2:10-13Therefore` split** on 2026-11-27, the numbered book and
+  the run-together reference in one string, as on 2026-11-10.
+- **A quotation rejoined** on 2026-11-27: his 2 Timothy 2:10-13 breaks across
+  a blank line mid-verse, after "If we deny Him,". Read as one quotation, the
+  same call as the psalm line break on 2026-11-16.
+- **Five abbreviated numbered references spaced** on 2026-11-26 -- `1Thess.`,
+  `1John` and `2Tim.` to `1 Thess.`, `1 John` and `2 Tim.` -- matching the
+  form the archive already uses for `2 Pet. 3` and `2 Cor. 5`. His
+  abbreviations are kept in the bubble; only the URLs normalise.
+- **Bullets set from his `·` marks** on 2026-11-26 (four) and 2026-11-27
+  (three), as on 2026-10-29, 2026-11-10 and 2026-11-22.
 - **Nothing on 2026-11-25.** Its paragraphs arrived already separated and
   all three references came through spaced, `Heb. 6:4-6` included.
 - **Three bullets set from his `·` marks** on 2026-11-22, as on 2026-10-29
@@ -1251,6 +1272,23 @@ alongside.
   sentence. Kept as capitals, which is the standing treatment of his
   emphasis; OMNIPOTENT on 2026-11-03 is the same call. The first of them also
   runs two sentences together without punctuation, and that is left too.
+- **2026-11-30's answer may be the wrong word.** Asked "Are attitudes really
+  important as far as our salvation is concerned?", he answers "actions are
+  all important" -- and then argues for the rest of the devo that the heart
+  and the attitudes behind the actions are what count. *Attitudes* is what
+  the sentence seems to want. Substantive enough to be worth checking against
+  the original, so it is left exactly as he sent it rather than guessed at.
+- 2026-11-30 has "when heart of the person is not right" (*the heart*), and
+  "getting our heart right getting our convictions and our attitude right",
+  which wants a comma or an *and*.
+- 2026-11-27 has "the weather is cold or wet or worst" (*worse*), "let us do
+  with out might" in the hymn (*with our might*), and "It is easy to stay in
+  our comfort zones and instead of getting out and getting to work", which
+  loses its thread halfway.
+- 2026-11-28 writes "not one thing that i have" with a lower-case *i*, and
+  shouts twice -- "WHAT heaven is" and "AND I WANT TO GO THERE!" -- both kept,
+  as on 2026-11-13 and 2026-11-17. His "a good, good wife.." uses the same
+  `..` ellipsis as 2026-11-16's "Stand therefore..,".
 - 2026-11-25 has "he's the fella that going to get you" (*that's going to*),
   and a question that never gets its mark: "What happens if the navigator
   fails to read the GPS correctly & pay close attention to the wind, or the
@@ -1412,6 +1450,37 @@ alongside.
   argues from, but taking it would have put this devo's headline a single
   verse away from 2026-10-14's. It is cited twice now, so it is the 40th
   verse in the index with more than one devo against it.
+- **2026-11-26 is "The Attitude of Gratitude"**, his own phrase from the
+  paragraph above the bullets. It sits alongside "An Attitude of
+  Indebtedness" and "Fundamental Attitudes" without colliding with either.
+  `scripture` is **Colossians 4:2**, the first of the three verses he opens
+  with and new to the archive, as is Hebrews 13:15; Philippians 4:6 now has
+  three devos against it. It is the Thanksgiving Day devo, and the only one
+  in the archive with five parenthetical cross-references inside its bullets.
+- **2026-11-27 is "Fair-Weather Hunter"**, his own description of himself in
+  the deer camp, which is the devo's hinge -- staying by the fire while
+  everyone else goes out. `scripture` is **2 Timothy 2:10-13**, its only
+  reference and new to the archive. Its closing hymn, "To the work, to the
+  work", is set as a blockquote with no reference prefix, the treatment
+  2026-08-26 gives "Sweet will of God"; unlike 2026-11-09's hymn he sent this
+  one as running prose rather than as verse lines, so it is not broken into
+  lines.
+- **2026-11-28 could not be called what it asks to be called.** It opens "I
+  want to go to heaven, more than anything else", and 2026-05-15 already has
+  that exact title. "Glory and Splendor" comes from the sentence the devo
+  builds to instead. `scripture` is **Revelation 14:13**; it and Revelation
+  21:4 each gain a second devo, and 1 Peter 1:3-4 is new -- distinct from the
+  1 Peter 1:3-5 on 2026-09-14 and 2026-11-10.
+- **2026-11-28 is the most personal devo in the archive**: 59 years of
+  marriage, children, grandchildren and great-grandchildren, named as
+  blessings that still do not compare. Nothing about it needed handling
+  differently, but it is worth knowing it is there.
+- **2026-11-30 is "Looking Inward First"**, his phrase for the thing he says
+  the brethren would rather not do. `scripture` is **Mark 7:21-23**, its only
+  reference and new to the archive. Its quotation closes with a mark that was
+  never opened, so that one renders straight, as on 2026-10-30 and since.
+- **All four summaries are verbatim**, three of them trimmed only of a
+  leading word.
 - **2026-11-25 is "Lest We Drift Away"**, taken from Hebrews 2:1 itself,
   which is both the phrase the devo expounds and its subject. `scripture` is
   **Hebrews 2:1-3**, new to the archive. Its other two references are not:
