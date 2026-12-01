@@ -143,7 +143,7 @@ Two kinds of reference are deliberately left as plain text rather than
 guessed at: `Peter 1:6-7` on 2026-07-07, which is missing its book number,
 and `Psalms 119: (18)`, whose shape is too irregular to parse.
 
-`/scripture/` lists all 393 references in canonical order, Genesis to
+`/scripture/` lists all 395 references in canonical order, Genesis to
 Revelation, each linking to the devo that quotes it -- or to each of them,
 for the 46 verses cited more than once. It is linked from the home page
 only. The page is built by `src/_data/scriptureIndex.js`, which reads the
@@ -1623,6 +1623,74 @@ alongside.
   recorded testimony. 2026-03-10 "The List of Witnesses" is the nearest
   earlier devo to Nov 6's argument, on the same resurrection eyewitnesses from
   1 Corinthians 15:3-8, but it shares no verse with it.
+
+---
+
+#### December 2026 — 1 devo — `references/manual-devos.md`
+
+Open. Hand-entered like every devo since October, so there is no
+`references/dec-2026/` and will not be one unless a batch of screenshots
+turns up.
+
+*Assumptions*
+
+- **The date came from its own header**, "Tue, Dec 1st 7:29 AM". Dec 1 2026
+  *is* a Tuesday, so header and calendar agree. The header drops the "at" the
+  older entries use, as every entry has since Nov 2, and gets the ordinal
+  right, which November managed all but once.
+- **The entry omits `source:`**, which the file documents as defaulting to
+  `manual`. Taken as manual, as throughout November.
+
+*Coverage*
+
+- Dec 1 only, text-only, no screenshot.
+- **Dec 2 onward has not been provided yet.**
+
+*Corrections applied*
+
+- `1Peter 5:5-7` spaced, the standing practice for numbered books. The Psalm
+  reference came through clean, and the paragraphs arrived already separated.
+
+*Left as written — worth a look*
+
+- **The C. S. Lewis quotation carries two lower-case "i"s** -- "I do not
+  think i have ever heard anyone accuse himself of this vice" and "i have
+  very seldom met anyone" -- in a passage that capitalises the pronoun four
+  other times. They are in his typing of the quotation rather than in Lewis,
+  but correcting someone else's words back toward their original is a bigger
+  step than correcting his own, so both stand. 2026-11-28's lower-case "i" is
+  the same character in his own prose.
+- The quotation also reads "which everyone in the world loathes when he sees
+  in someone else", where *Mere Christianity* has "when he sees it in someone
+  else". Kept, for the same reason.
+- "who have done everything, knows everything" mixes its agreement, and "Yet
+  in the same breath we might condemn those prideful fellows we turn right
+  around and begin to brag" loses its thread where a *while* or a comma would
+  hold it.
+- `WHY do You stand afar off` opens Psalm 10:1 in capitals, which is how the
+  printing he quotes sets the first word of the psalm. Not emphasis of his,
+  but reproduced either way.
+
+*Notes*
+
+- **The Lewis passage is set as a blockquote**, with his citation line "C. S.
+  Lewis "Mere Christianity" (pg. 109)" as its own paragraph above it. The
+  archive keeps short attributed quotations inline -- John Adams on
+  2026-06-23, R.C. Sproul on 2026-04-08, both a sentence or two -- and gives
+  a blockquote to whole passages by another writer, as with his son Brad's
+  story on 2026-06-15 and the Charles Payne excerpt on 2026-11-24. At about
+  150 words this belongs with the second group: run inline it would be
+  indistinguishable from his own voice for most of the bubble.
+- **His quotation marks around the Lewis passage are dropped**, as on
+  2026-11-24. The blockquote already says *quotation*, and marking it twice
+  is noise. The quotes around the book title stay, because they are doing a
+  different job. His words, and Lewis's, are untouched.
+- `scripture` is **Psalm 10:1-4**, which he opens with; it and 1 Peter 5:5-7
+  are both new to the archive. The title is ours -- no existing title in the
+  archive is built on pride or humility, so nothing had to be stepped around
+  for once.
+- The summary is verbatim and untrimmed: "We hate pride in others but refuse
+  to see it as a personal problem."
 
 ---
 
